@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ma PUB! </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <h1>Mes salutaions chers CLIENTS!</h1>
+    <p> Je m'appelle <strong>Horus et j'aime beaucoup les animaux!</strong> <br>Ceci est une brève publication de ma petite personne. <b>Merci</b></p>
+    <ol>
+        <li>Ma passion: <b>L'informatique, les animaux et la mécanique</b></li>
+        <li>Mon artiste préféré: Fally ipapu et Youssoupha</li>
+        <li>Ma boisson préférée: Beaufort</li>
+        <li>Mon repas préféré: Toute sorte de macaroni et les ignames</li>
+    </ol>
+    <del>Zéro arnaque</del> <br>
+    <label>Mes prestations :</label>
+<select>
+    <option>Vaccinations</option>
+  <option>Douches et entretiens</option>
+  <option>Désinfections</option>
+  <option>Déparasitages</option>
+  <option>& Autres...</option>
+</select>
+<p>Pour tout vos soins veuillez me contacter</p>
+<button>Me contacter!</button>
+</main>
+<footer> @Horus_Simple 01 96 02 90 13</footer>
+</body>
+</html>
+
+body{
+    background-color: hsl(84, 14%, 93%);
+    color: currentColor;
+    font-family:'Times New Roman', Times, serif;
+    font-size:25px;
+}
+h1{
+    color: rgb(14, 127, 46);
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h2 {
+  color: #185FA5;
+  font-size: 20p
+  margin-bottom: 8px;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+button {
+  background: #a7c801;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+button:hover{
+    color: black;
+    background-color: antiquewhite;
+}
+del{
+    font-family: monospace;
+    font-size: 50px;
+}
